@@ -39,3 +39,5 @@ oauth2client
 streamlit-mic-recorder 
 openai
 sacremoses
+reportlab
+

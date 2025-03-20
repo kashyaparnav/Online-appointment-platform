@@ -10,7 +10,7 @@
     <header>
         <div class="top-header">
             <div class="logo">
-                <img src="images\your-medico-3-high-resolution-logo.png" alt="Ritik">
+                <img src="medico-logo.png" alt="Ritik">
             </div>
             <div class="search-container">
                 <input type="text" placeholder="Search Doctor or Hospital" class="search_box">
@@ -30,27 +30,31 @@
                     <span>Our Helpline</span>
                     <a href="tel:+918069991061" class="helpline-number">+91 6393828666</a>
                 </div>
+                <div class = login>
+                    <button class="login-btn" onclick="location.href='signup.html'">Get Started</button> 
+                </div>
             </div>
         </div>
         <nav class="main-nav">
             <ul>
-                <li><a href="#">Patient Care</a></li>
-                <li><a href="#">Centres of Excellence</a></li>
-                <li><a href="#">Health Information</a></li>
-                <li><a href="#">Corporate</a></li>
-                <li><a href="#">International patients</a></li>
-                <li><a href="#">Academics & Research</a></li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">All Doctors</a></li>
+                <li><a href="#">International Doctors</a></li>
+                <li><a href="#">About US</a></li>
                 <li><a onclick=findNearbyHospitals()>Hospitals</a></li>
                 <li><a href="#">Contact Us</a></li>
             </ul>
         </nav>
     </header>
+    <script>
+        (function(){if(!window.chatbase||window.chatbase("getState")!=="initialized"){window.chatbase=(...arguments)=>{if(!window.chatbase.q){window.chatbase.q=[]}window.chatbase.q.push(arguments)};window.chatbase=new Proxy(window.chatbase,{get(target,prop){if(prop==="q"){return target.q}return(...args)=>target(prop,...args)}})}const onLoad=function(){const script=document.createElement("script");script.src="https://www.chatbase.co/embed.min.js";script.id="Bx4KkzaCpF4NsCN7vtyXn";script.domain="www.chatbase.co";document.body.appendChild(script)};if(document.readyState==="complete"){onLoad()}else{window.addEventListener("load",onLoad)}})();
+        </script>
     <main>
         <section class="services">
-            <img class = "Background" src = "https://www.shutterstock.com/image-photo/doctor-show-medical-diagnosis-report-260nw-2347923319.jpg"  alt ="bcgimg">
+            <!-- <img class = "Background" src = "https://www.shutterstock.com/image-photo/doctor-show-medical-diagnosis-report-260nw-2347923319.jpg"  alt ="bcgimg"> -->
             <div class="service-grid">
-                <div class="service-card" onclick="window.location.href='http://localhost:8501'">
-                    <img class="service-card" src="https://imgs.search.brave.com/FzAmgk76xlPw1akdhKO-gmBPAqQmDDF8xa_om-RnjnY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS1waG90by9o/aWdoLWFuZ2xlLXBh/dGllbnQtZmlsbGlu/Zy1jb25zZW50LWRv/Y3VtZW50XzIzLTIx/NDk5NDE0NjUuanBn/P3NlbXQ9YWlzX2h5/YnJpZA" alt="Book Appointment" class="service-image">
+                <div class="service-card" onclick="window.location.href='http://localhost:8504'">
+                    <img src="https://imgs.search.brave.com/FzAmgk76xlPw1akdhKO-gmBPAqQmDDF8xa_om-RnjnY/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/ZnJlZS1waG90by9o/aWdoLWFuZ2xlLXBh/dGllbnQtZmlsbGlu/Zy1jb25zZW50LWRv/Y3VtZW50XzIzLTIx/NDk5NDE0NjUuanBn/P3NlbXQ9YWlzX2h5/YnJpZA" alt="Book Appointment" class="service-image">
                     <span>Book Appointment</span>
                 </div>
                 <div class="service-card" onclick="openDiseaseModal()">
@@ -61,7 +65,7 @@
                     <img src="https://imgs.search.brave.com/XPTApAIq1QBvVtY5koZlyqB7g57EZLzxAgkaM8OHo84/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9ob3NwaXRhbC1i/dWlsZGluZy1yZWQt/Y3Jvc3MtbWVkaWNh/bC1pbnN0aXR1dGlv/bi1oZWFsdGgtdHJl/YXRtZW50LWRpc2Vh/c2Utd2FsbHBhcGVy/LWJhY2tncm91bmRf/MzI3OTAzLTE0MDIz/MzQuanBnP3NlbXQ9/YWlzX2h5YnJpZA" alt="Find Hospital" class="service-image">
                     <span>Find Hospital</span>
                 </div>
-                <div class="service-card">
+                <div class="service-card" onclick="window.location.href='http://localhost:8504/Health'">
                     <img src="https://imgs.search.brave.com/XQfGx27g-OpEBrxU3YI8_8sikdKzgjGpRDNs9GRqe_c/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90My5m/dGNkbi5uZXQvanBn/LzAyLzQwLzQyLzY2/LzM2MF9GXzI0MDQy/NjY4Ml9XYlIwMHpz/MnEzMmJRV0hvZVlP/WHp6MHFQTUY2TmJY/ay5qcGc" alt="Health Check-Up" class="service-image">
                     <span>Book Health Check-Up</span>
                 </div>
@@ -75,6 +79,61 @@
                 </div>
             </div>
         </section>
+    <div class = "speacialtext">
+        <h2>Find by speciality</h2>
+    </div>
+        <section class = "specialist">
+            <div class="specialists-grid">
+                <!-- Urology -->
+                <div class="specialist-card">
+                    <div class="specialist-image">
+                        <img src="hospital_img\IMG-20250321-WA0003.jpg" alt="Urologist">
+                    </div>
+                    <h2 class="specialist-title">Urology</h2>
+                </div>
+                
+                <!-- Dentist -->
+                <div class="specialist-card">
+                    <div class="specialist-image">
+                        <img src="hospital_img\IMG-20250321-WA0004.jpg" alt="Dentist">
+                    </div>
+                    <h2 class="specialist-title">Dentist</h2>
+                </div>
+                
+                <!-- Middle left (unlabeled in original) -->
+                <div class="specialist-card">
+                    <div class="specialist-image">
+                        <img src="hospital_img\IMG-20250321-WA0005.jpg" alt="Doctor">
+                    </div>
+                    <h2 class="specialist-title">Family Medicine</h2>
+                </div>
+                
+                <!-- Dermatologist -->
+                <div class="specialist-card">
+                    <div class="specialist-image">
+                        <img src="hospital_img\IMG-20250321-WA0006.jpg" alt="Dermatologist">
+                    </div>
+                    <h2 class="specialist-title">Dermatologist</h2>
+                </div>
+                
+                <!-- Neurologist -->
+                <div class="specialist-card">
+                    <div class="specialist-image">
+                        <img src="hospital_img\IMG-20250321-WA0007.jpg" alt="Neurologist">
+                    </div>
+                    <h2 class="specialist-title">Neurologist</h2>
+                </div>
+                
+                <!-- Gynecologist -->
+                <div class="specialist-card">
+                    <div class="specialist-image">
+                        <img src="hospital_img\IMG-20250321-WA0008.jpg" alt="Gynecologist">
+                    </div>
+                    <h2 class="specialist-title">Gynecologist</h2>
+                </div>
+            </div>
+        </section>
+
         <section class="about-us">
             <h2>About Us</h2>
             <p>Welcome to Your Medico! We are dedicated to providing exceptional healthcare services through our platform. Our mission is to connect patients with the best doctors, hospitals, and medical resources to ensure a healthier future for all.</p>
@@ -82,7 +141,7 @@
     
         <section class="project-info">
             <h2>Our Aim</h2>
-            <p>Ou aim is to create an accessible healthcare platform that offers a range of services such as booking appointments, consulting online, and finding hospitals or doctors. Our goal is to make healthcare more convenient and efficient for everyone.</p>
+            <p>Our aim is to create an accessible healthcare platform that offers a range of services such as booking appointments, consulting online, and finding hospitals or doctors. Our goal is to make healthcare more convenient and efficient for everyone.</p>
         </section>
         <footer>
             <div class="footer-content">
@@ -116,7 +175,5 @@
         </div>
     </div>
     <script src="ritik.js"></script>
-
 </body>
 </html>
-

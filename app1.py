@@ -25,8 +25,7 @@ with st.sidebar:
     div.stButton > button:hover {
        
         color: green;
-        border-color: green;
-        
+        border-color: green;  
     }
     </style>
     """, unsafe_allow_html=True)

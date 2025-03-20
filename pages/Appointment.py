@@ -97,8 +97,11 @@ if user_prompt:
     with st.chat_message("assistant"):
         st.markdown(response["output"], unsafe_allow_html=True)
         if "Your Appointment is successfully booked" in response["output"] or "successfully booked" in response["output"]:
+            pdf_path = r"C:\Users\gupta\Downloads\appointment  reciept.pdf"
+            with open(pdf_path, "rb") as file:
+                pdf_data = file.read()
             with st.sidebar:
-                st.button("Download Reciept" , key= "reciept" )
+                st.download_button(label="Download Receipt" , data=pdf_data,file_name="appointment_receipt.pdf" , mime="application/pdf")
 
         st.session_state.messages.append({"role": "assistant", "content": response["output"]})
 st.markdown(

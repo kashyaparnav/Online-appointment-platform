@@ -11,6 +11,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  
 }
 
 body {
@@ -18,20 +19,19 @@ body {
   background-color: var(--gray-light);
   color: var(--text-dark);
   overflow-x: hidden;
-  /* overflow: hidden; */
+  background-color: white;
 }
 body {
-  height: 200vh; /* Forces scroll but isn't dynamic */
+  height: 200vh;
 }
 
-/* Header Styles */
 header {
   background: var(--white);
   box-shadow: 0 4px 8px var(--shadow);
   position: fixed;
   top: 0;
   z-index: 1000;
-  width: 100%; /* Decreased header width */
+  width: 100%;
   margin: 0 auto;
 }
 
@@ -39,19 +39,14 @@ header {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 6px 8em;
-  border-bottom: 2px solid var(--accent-green);
+  padding: 6px 4em;
+  /* border-bottom: 2px solid var(--accent-green); */
 }
 
 .logo img {
   height: 60px;
   transition: transform 0.2s;
   border-radius: 8px;
-  box-shadow: 0 2px 4px var(--shadow);
-}
-
-.logo img:hover {
-  transform: scale(1.1);
 }
 
 .search-container {
@@ -61,9 +56,10 @@ header {
   width: 100%;
   height: 40px; /* Decreased height/width */
   box-shadow: 0 2px 6px var(--shadow);
-  border-radius: 10px;
+  border-radius: 21px;
   overflow: hidden;
-  border: 1px solid #ced4da;
+  border: 1px solid #5f6FFF;
+  background-color: oklch(0.97 0.01 254.75);
 }
 .search-container img{
   width:20px;
@@ -78,7 +74,7 @@ header {
 }
 
 .search_button {
-  background: var(--accent-green);
+  background-color: #5f6FFF;
   border: none;
   padding: 5px 10px;
   cursor: pointer;
@@ -88,21 +84,28 @@ header {
 
 .search_button:hover {
   transform: scale(1.05);
-  background-color: #00a0c9;
+  background-color: #5f6FFF;
 }
 
 .header-right {
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 40px;
 }
-
-/* Language selector styles */
+.login-btn{
+  width: 130px;
+  height: 35px;
+  color: white;
+  background-color: #5f6FFF;
+  border-radius: 25px;
+  border : 1px solid #0077b6; 
+  cursor: pointer;
+}
 .language-selector select {
   padding: 8px 12px;
   border-radius: 5px;
-  border: 1px solid var(--accent-green);
-  background-color: var(--white);
+  border: 1px solid #5f6FFF;
+  background-color: oklch(0.97 0.01 254.75);
   color: var(--text-dark);
   font-size: 14px;
   cursor: pointer;
@@ -115,32 +118,27 @@ header {
   border-color: var(--primary-blue);
 }
 
-/* Helpline box styles */
 .helpline-box {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  background-color: #f8f9fa;
+  background-color: oklch(0.97 0.01 254.75);
   padding: 8px 12px;
   border-radius: 5px;
-  border-left: 3px solid var(--primary-blue);
+  border: 1px solid #5f6FFF;
 }
 
 .helpline-box span {
   font-size: 12px;
-  color: #6c757d;
+  color: #0e0c0c;
+  padding-bottom: 4px;
 }
 
 .helpline-number {
   font-size: 14px;
-  font-weight: bold;
-  color: var(--primary-blue);
+  color: #2a2a2b;
   text-decoration: none;
   transition: color 0.3s;
-}
-
-.helpline-number:hover {
-  color: var(--accent-green);
 }
 
 .email-button {
@@ -162,7 +160,8 @@ header {
   display: flex;
   list-style: none;
   padding: 1rem 11rem;
-  background: var(--primary-blue);
+  background: #5f6FFF;
+  padding-left: 25em;
 }
 
 .main-nav a {
@@ -172,12 +171,6 @@ header {
   transition: background 0.3s, border-radius 0.3s;
 }
 
-.main-nav a:hover {
-  background: var(--accent-green);
-  border-radius: 8px;
-}
-
-/* Slideshow styles */
 .slideshow-container {
   width: 100%;
   height: 400px;
@@ -242,7 +235,7 @@ header {
 }
 
 .service-card {
-  background: #0077b6;
+  background: oklch(0.97 0.01 254.75);
   border-radius: 12px;
   box-shadow: 0 4px 8px var(--shadow);
   transition: transform 0.3s, box-shadow 0.3s;
@@ -250,6 +243,7 @@ header {
   position: relative;
   cursor: pointer;
   height: 300px;
+  border: 1px solid #5f6FFF;
 }
 
 .service-card img {
@@ -263,15 +257,17 @@ header {
   bottom: 33px;
   left: 50%;
   transform: translateX(-50%);
-  background: #cde8e8;
-  color: black;
+  background:rgb(246, 246, 251);
+  color: #5f6fff;
   padding: 5px 10px;
-  border: 0.5px solid #003454;
+  /* border: 0.5px solid #5f6fff; */
   border-radius: 8px;
   font-weight: bold;
-  font-size: 14px;
-  font-weight: 500;
+  font-size: 18px;
+  font-weight: 600;
   line-height: 1.6;
+  width: 14em;
+  margin-left: 2.1em;
 }
 
 .service-card:hover {
@@ -400,25 +396,22 @@ header {
     width: 90%;
   }
 }
-.search-container {
-  border-radius: 2px;
-}
-/* // about us and projct info  */
-/* About Us Section */
 .about-us {
   padding: 40px 20px;
-  background-color: #f5f5f5;
+  /* background-color: #f5f5f5; */
   text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
 }
 
 .about-us h2 {
   font-size: 2rem;
-  color: #007bff;
+  color: #000000;
   margin-bottom: 10px;
 }
 
 .about-us p {
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   color: #555;
   max-width: 800px;
   margin: 0 auto;
@@ -427,25 +420,26 @@ header {
 /* About the Project Section */
 .project-info {
   padding: 40px 20px;
-  background-color: #e9ecef;
   text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
 }
 
 .project-info h2 {
   font-size: 2rem;
-  color: #007bff;
-  margin-bottom: 10px;
+  color: #000000;
+  margin-bottom: 10px ;
 }
 
 .project-info p {
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   color: #555;
   max-width: 800px;
   margin: 0 auto;
 }
 
 footer {
-  background-color: var(--primary-blue);
+  background-color: #5f6FFF;
   color: white;
   padding: 10px 10px;
   text-align: center;
@@ -464,13 +458,13 @@ footer {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 20px;
+  gap: 0px;
 }
 
 .footer-info h2 {
   font-size: 2rem;
   margin-top: 20px;
-  color: var(--accent-green);
+  color: white;
 }
 
 .footer-info p {
@@ -588,3 +582,66 @@ main {
   box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
 }
 
+.speacialtext h2{
+  margin-left: 27em;
+  margin-bottom: 1.1em;
+}
+
+.specialists-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9px;
+  max-width: 489px;
+  margin: 0 auto;
+}
+
+.specialist-card {
+  background-color: oklch(0.97 0.01 254.75);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  border: 1px solid #5f6FFF;
+  cursor: pointer;
+}
+
+.specialist-image {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 15px;
+  background-color: #f5f5f5;
+}
+
+.specialist-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.specialist-title {
+  font-size: 20px;
+  font-weight: bold;
+  color: #000;
+  
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .specialists-grid {
+      grid-template-columns: 1fr;
+  }
+  
+  .specialist-image {
+      width: 150px;
+      height: 150px;
+  }
+}
+
+.specialist{
+  margin-bottom: 4em;
+  margin-right: 17em;
+}
