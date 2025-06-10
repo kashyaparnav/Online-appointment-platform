@@ -52,7 +52,6 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }
 
-  // Initialize mobile menu
   createMobileMenu()
 
   // Update on resize

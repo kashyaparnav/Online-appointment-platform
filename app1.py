@@ -134,3 +134,4 @@ if prompt := st.chat_input("Ask about doctor's timing, hospital information, or 
         st.markdown(response["output"], unsafe_allow_html=True)
 
     st.session_state.messages.append({"role": "assistant", "content": response["output"]})
+    

@@ -232,4 +232,5 @@ with st.sidebar:
     
     manual = st.button("Book Manually")
 
+
 # st.markdown('<img src="https://cdn3.iconfinder.com/data/icons/flat-set-1/64/flat_set_1-13-1024.png" class="audio-recorder-icon">', unsafe_allow_html=True)
